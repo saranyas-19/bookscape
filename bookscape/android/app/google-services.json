@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "964454296350",
+    "project_id": "bookscape-561e1",
+    "storage_bucket": "bookscape-561e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964454296350:android:e94f72ff6797da0259f70f",
+        "android_client_info": {
+          "package_name": "com.example.bookscape"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "964454296350-1msdpv8n3gp8tfhr0p0j5mkdu5of009s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.bookscape",
+            "certificate_hash": "bb0660a945ba1d4b2f39f2fc19def706be0c2b5e"
+          }
+        },
+        {
+          "client_id": "964454296350-5mtn6udso1vm7t9g2lg2us275n6nmgd1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5giPd1C-xMc8pJ01emCXEYbo5bSCB7GI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "964454296350-5mtn6udso1vm7t9g2lg2us275n6nmgd1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
